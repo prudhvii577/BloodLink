@@ -21,3 +21,37 @@ DEFAULT_AUTO_FIELD = 'django.db.models.BigAutoField'
 CORS_ALLOWED_ORIGINS = ['http://localhost:3000','http://127.0.0.1:3000']
 REST_FRAMEWORK = {'DEFAULT_AUTHENTICATION_CLASSES':['rest_framework_simplejwt.authentication.JWTAuthentication'],'DEFAULT_PERMISSION_CLASSES':['rest_framework.permissions.AllowAny']}
 SIMPLE_JWT = {'ACCESS_TOKEN_LIFETIME':timedelta(days=30),'REFRESH_TOKEN_LIFETIME':timedelta(days=30),'UPDATE_LAST_LOGIN':False}
+# Deployment settings
+
+import dj_database_url
+
+if os.getenv("DATABASE_URL"):
+    DATABASES["default"] = dj_database_url.parse(
+        os.environ["DATABASE_URL"]
+    )
+
+render_host = os.getenv("RENDER_EXTERNAL_HOSTNAME")
+
+if render_host:
+    ALLOWED_HOSTS.append(render_host)
+    CSRF_TRUSTED_ORIGINS = [f"https://{render_host}"]
+    SECURE_PROXY_SSL_HEADER = (
+        "HTTP_X_FORWARDED_PROTO", "https"
+    )
+    SESSION_COOKIE_SECURE = True
+    CSRF_COOKIE_SECURE = True
+
+frontend_url = os.getenv("FRONTEND_URL")
+
+if frontend_url:
+    CORS_ALLOWED_ORIGINS.append(frontend_url.rstrip("/"))
+
+STATIC_URL = "/static/"
+STATIC_ROOT = BASE_DIR / "staticfiles"
+
+MIDDLEWARE.insert(
+    MIDDLEWARE.index(
+        "django.middleware.security.SecurityMiddleware"
+    ) + 1,
+    "whitenoise.middleware.WhiteNoiseMiddleware"
+)
