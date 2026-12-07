@@ -1,0 +1,36 @@
+.section-title,.pagehead {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 18px;
+  margin: 30px 0 18px;
+}
+
+.section-title h2,.pagehead h1 {
+  margin: 4px 0 0;
+  letter-spacing: -.9px;
+  line-height: 1.2;
+}
+
+.section-title h2 {
+  font-size: 28px;
+}
+
+.section-title h2 svg {
+  vertical-align: middle;
+  color: var(--red);
+}
+
+.section-title p,.pagehead p {
+  margin: 7px 0 0;
+  color: var(--muted);
+}
+
+.pagehead {
+  margin-top: 8px;
+  margin-bottom: 24px;
+}
+
+.pagehead h1 {
+  font-size: 36px;
+}

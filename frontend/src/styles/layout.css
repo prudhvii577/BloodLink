@@ -1,0 +1,6 @@
+main {
+  max-width: 1280px;
+  margin: 0 auto;
+  min-height: calc(100vh - 156px);
+  padding: 30px 30px 64px;
+}

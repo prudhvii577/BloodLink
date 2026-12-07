@@ -1,0 +1,15 @@
+.profile {
+  max-width: 650px;
+}
+
+.profile>div,.breakdown>div {
+  display: flex;
+  justify-content: space-between;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--line);
+  gap: 10px;
+}
+
+.profile>button {
+  margin-top: 20px;
+}

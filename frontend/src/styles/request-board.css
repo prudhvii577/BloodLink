@@ -1,0 +1,110 @@
+.board {
+  display: grid;
+  grid-template-columns: 240px 1fr;
+  gap: 22px;
+  align-items: start;
+}
+
+.panel {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 22px;
+  box-shadow: 0 3px 9px #2d193303;
+}
+
+.panel h2,.panel h3 {
+  margin-top: 0;
+  letter-spacing: -.3px;
+}
+
+.filters {
+  display: grid;
+  gap: 15px;
+  padding: 19px;
+}
+
+.filters h3 {
+  margin: 0;
+}
+
+label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 13px;
+  font-weight: 650;
+  color: #514b55;
+}
+
+input,select {
+  width: 100%;
+  background: white;
+  color: #29232c;
+  border: 1px solid #ddd7df;
+  border-radius: 8px;
+  min-height: 40px;
+  padding: 8px 10px;
+  outline: none;
+  font-size: 14px;
+}
+
+input:focus,select:focus {
+  border-color: var(--red);
+  box-shadow: 0 0 0 3px #aa1f3d15;
+}
+
+.search {
+  display: flex;
+  align-items: center;
+  border: 1px solid #ddd7df;
+  border-radius: 8px;
+  padding-left: 10px;
+  color: #777;
+}
+
+.search input {
+  border: none;
+  box-shadow: none;
+  min-width: 0;
+}
+
+.check {
+  flex-direction: row;
+  align-items: center;
+  gap: 9px;
+}
+
+.check input {
+  width: 16px;
+  min-height: 16px;
+  accent-color: var(--red);
+}
+
+.resultsbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  margin-bottom: 14px;
+}
+
+.resultsbar label {
+  flex-direction: row;
+  align-items: center;
+  white-space: nowrap;
+}
+
+.resultsbar select {
+  width: auto;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(2,minmax(0,1fr));
+  gap: 18px;
+}
+
+.hospitalcards {
+  grid-template-columns: repeat(3,minmax(0,1fr));
+}

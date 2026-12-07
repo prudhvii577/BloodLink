@@ -1,0 +1,25 @@
+.eligibility {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  border: 1px solid;
+  padding: 14px 18px;
+  border-radius: 12px;
+  margin: 18px 0;
+}
+
+.eligibility.eligible {
+  background: #edf9f1;
+  color: #22673e;
+  border-color: #c8e8d2;
+}
+
+.eligibility.ineligible {
+  background: #fff6e2;
+  color: #865615;
+  border-color: #f0d99f;
+}
+
+.eligibility div div {
+  font-size: 13px;
+}

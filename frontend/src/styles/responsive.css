@@ -1,0 +1,139 @@
+@media (min-width:1450px) {
+  .brand small {
+    display: inline;
+  }
+}
+
+@media (max-width:1000px) {
+  nav {
+    gap: 12px;
+  }
+  .navwrap {
+    padding: 12px 20px;
+  }
+  .hospitalcards {
+    grid-template-columns: repeat(2,1fr);
+  }
+  .tiles {
+    grid-template-columns: repeat(3,1fr);
+  }
+  .critical-grid {
+    grid-template-columns: repeat(2,1fr);
+  }
+}
+
+@media (max-width:760px) {
+  main {
+    padding: 18px 15px 40px;
+  }
+  .navwrap {
+    padding: 12px 15px;
+  }
+  .mobile {
+    display: grid;
+  }
+  nav {
+    display: none;
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 64px;
+    background: white;
+    padding: 16px;
+    flex-direction: column;
+    align-items: stretch;
+    box-shadow: 0 10px 15px #0001;
+  }
+  nav.expanded {
+    display: flex;
+  }
+  .hero {
+    padding: 28px;
+    min-height: 250px;
+  }
+  .hero-art {
+    display: none;
+  }
+  .hero h1 {
+    font-size: 48px;
+  }
+  .board,.two,.three,.authwrap {
+    grid-template-columns: 1fr;
+  }
+  .filters {
+    grid-template-columns: repeat(2,minmax(0,1fr));
+  }
+  .filters h3 {
+    grid-column: 1/-1;
+  }
+  .cards,.hospitalcards {
+    grid-template-columns: repeat(2,minmax(0,1fr));
+  }
+  .critical-grid {
+    grid-template-columns: 1fr;
+  }
+  .pagehead h1 {
+    font-size: 29px;
+  }
+  .tiles {
+    grid-template-columns: repeat(2,minmax(0,1fr));
+  }
+  .authintro {
+    padding: 25px;
+  }
+  .authintro h1 {
+    font-size: 30px;
+    margin: 10px 0;
+  }
+  .authintro small {
+    margin-top: 5px;
+  }
+  .foot {
+    flex-wrap: wrap;
+  }
+  .pagehead,.section-title {
+    align-items: flex-start;
+  }
+  .resultsbar label {
+    font-size: 12px;
+  }
+  .gate {
+    flex-wrap: wrap;
+  }
+}
+
+@media (max-width:480px) {
+  .cards,.hospitalcards,.formgrid {
+    grid-template-columns: 1fr;
+  }
+  .filters {
+    grid-template-columns: 1fr;
+  }
+  .hero {
+    padding: 25px;
+  }
+  .section-title,.pagehead {
+    flex-wrap: wrap;
+  }
+  .resultsbar {
+    flex-wrap: wrap;
+  }
+  .authform {
+    padding: 22px;
+  }
+  .panel {
+    padding: 17px;
+  }
+  .barpair {
+    height: 130px;
+  }
+  .bars {
+    gap: 4px;
+  }
+  .foot {
+    padding: 15px;
+  }
+  .critical {
+    padding: 16px;
+  }
+}

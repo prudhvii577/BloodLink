@@ -1,0 +1,48 @@
+.desk {
+  margin-top: 20px;
+}
+
+.desk .panel>p {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.desk label {
+  margin: 12px 0;
+}
+
+.donorrow {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  padding: 13px 0;
+  border-bottom: 1px solid var(--line);
+  flex-wrap: wrap;
+}
+
+.mini-blood {
+  background: #fce5eb;
+  color: var(--red);
+  font-weight: 800;
+  border-radius: 8px;
+  padding: 8px;
+  min-width: 40px;
+  text-align: center;
+}
+
+.donorrow>div {
+  flex: 1;
+  min-width: 130px;
+}
+
+.donorrow small {
+  display: block;
+  color: var(--muted);
+  font-size: 12px;
+  overflow-wrap: anywhere;
+}
+
+.donorrow button {
+  font-size: 12px;
+  padding: 8px;
+}

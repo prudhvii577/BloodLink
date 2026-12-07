@@ -1,0 +1,29 @@
+footer {
+  border-top: 1px solid var(--line);
+  background: #fff;
+}
+
+.foot {
+  max-width: 1280px;
+  padding: 20px 30px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  justify-content: space-between;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.foot strong {
+  color: var(--red);
+  white-space: nowrap;
+}
+
+.foot strong svg {
+  vertical-align: middle;
+}
+
+.foot>span:nth-child(2) {
+  max-width: 640px;
+}

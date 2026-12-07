@@ -1,0 +1,41 @@
+.scroll {
+  overflow-x: auto;
+}
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+  font-size: 14px;
+}
+
+th,td {
+  text-align: left;
+  padding: 13px;
+  border-bottom: 1px solid var(--line);
+  white-space: nowrap;
+}
+
+th {
+  color: #605761;
+  background: #fbf9fb;
+  font-size: 13px;
+}
+
+.matrix th,.matrix td {
+  text-align: center;
+}
+
+.matrix td.yes {
+  background: #e7f6ec;
+  color: #297847;
+  font-weight: 800;
+}
+
+.matrix td.no {
+  color: #aaa;
+}
+
+.matrix tr.highlight th,.matrix tr.highlight td {
+  border-top: 2px solid var(--red);
+  border-bottom: 2px solid var(--red);
+}

@@ -1,0 +1,36 @@
+.notice {
+  padding: 28px 18px;
+  border: 1px dashed #dcd2db;
+  background: #fff;
+  border-radius: 12px;
+  text-align: center;
+  color: #786d78;
+}
+
+.notice.error {
+  border: 1px solid #efd0d9;
+  background: #fff7f8;
+  color: #a91f3d;
+}
+
+.notice p {
+  margin: 7px 0 12px;
+}
+
+.spinner {
+  display: inline-block;
+  width: 19px;
+  height: 19px;
+  border: 2px solid #efd2da;
+  border-top-color: var(--red);
+  border-radius: 50%;
+  animation: spin .8s linear infinite;
+  vertical-align: middle;
+  margin-right: 7px;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}

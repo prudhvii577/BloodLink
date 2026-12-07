@@ -1,0 +1,57 @@
+.authwrap {
+  max-width: 940px;
+  margin: 20px auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 10px 35px #4c233215;
+}
+
+.authintro {
+  background: linear-gradient(140deg,#72142d,#ae2946);
+  padding: 45px;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.authintro>svg {
+  font-size: 65px;
+  stroke-width: 1.2;
+}
+
+.authintro h1 {
+  font-size: 41px;
+  line-height: 1.13;
+  letter-spacing: -1.7px;
+}
+
+.authintro p {
+  color: #fbdbe4;
+}
+
+.authintro small {
+  color: #f7c9d5;
+  margin-top: 30px;
+}
+
+.authform {
+  border-radius: 0;
+  padding: 35px;
+  display: grid;
+  gap: 15px;
+}
+
+.authform h2,.authform p {
+  margin: 0;
+}
+
+.demo {
+  background: #f8f3f6;
+  padding: 10px;
+  border-radius: 8px;
+  font-size: 12px;
+  color: #74636e;
+}

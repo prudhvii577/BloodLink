@@ -1,0 +1,58 @@
+/* Styles shared by the three hospital blood-exchange pages. */
+.exchange-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 12px 0;
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 12px;
+}
+.exchange-tabs a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 14px;
+  color: var(--muted);
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 650;
+}
+.exchange-tabs a.active {
+  color: var(--red);
+  background: #f8e6ec;
+}
+.exchange-disclaimer { margin-bottom: 24px; }
+.exchange-form {
+  display: grid;
+  gap: 15px;
+  max-width: 780px;
+  scroll-margin-top: 145px;
+  margin: 16px 0 22px;
+}
+.exchange-form h2, .exchange-form p { margin: 0; }
+.exchange-section { margin-top: 20px; }
+.exchange-filters {
+  display: flex;
+  align-items: end;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-bottom: 20px;
+}
+.exchange-filters > label { flex: 1; min-width: 160px; }
+.exchange-results { margin-top: 20px; }
+.stock-card, .exchange-transfer { display: flex; flex-direction: column; gap: 12px; }
+.stock-card h3, .stock-card p, .exchange-transfer h3, .exchange-transfer p { margin: 0; }
+.stock-card-heading { display: flex; justify-content: space-between; gap: 8px; align-items: center; flex-wrap: wrap; }
+.stock-quantity { font-size: 26px; color: var(--red); margin-bottom: 4px; }
+.stock-card .button { align-self: flex-start; margin-top: auto; }
+.transfer-parties { display: grid; grid-template-columns: minmax(0,1fr) auto minmax(0,1fr); align-items: center; gap: 12px; padding: 14px; background: #faf6f8; border-radius: 9px; }
+.transfer-parties > div { display: grid; gap: 3px; overflow-wrap: anywhere; }
+.transfer-parties small, .transfer-parties div > span { color: var(--muted); font-size: 12px; }
+.badge.transfer-pending { color: #92610a; background: #fff1cf; }
+.badge.transfer-approved, .badge.transfer-dispatched { color: #205e90; background: #e2f1fd; }
+.badge.transfer-completed { color: #28764a; background: #e4f5ea; }
+.badge.transfer-rejected, .badge.transfer-cancelled { color: #7d3b4c; background: #f4e0e5; }
+.exchange-transfer .actions { margin-top: auto; }
+@media (min-width: 761px) {
+  .navwrap nav { flex-wrap: wrap; justify-content: flex-end; }
+}

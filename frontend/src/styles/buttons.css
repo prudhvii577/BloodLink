@@ -1,0 +1,57 @@
+.button,.pager button {
+  border: 1px solid transparent;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 10px 17px;
+  border-radius: 9px;
+  background: var(--red);
+  color: #fff;
+  font-weight: 650;
+  font-size: 14px;
+  line-height: 1.35;
+  min-height: 40px;
+  text-decoration: none;
+}
+
+.button:hover {
+  background: var(--dark);
+  text-decoration: none;
+}
+
+.button.secondary,.pager button {
+  color: #5a4850;
+  background: #fff;
+  border-color: #dfd6de;
+}
+
+.button.secondary:hover,.pager button:hover {
+  background: #fbf1f4;
+}
+
+.button.white {
+  background: #fff;
+  color: var(--dark);
+  border: 0;
+}
+
+.iconbtn,.mobile {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  padding: 10px;
+  color: var(--red);
+  display: grid;
+  place-items: center;
+}
+
+.mobile {
+  display: none;
+}
+
+.userchip {
+  border-radius: 8px;
+  background: #f8eaf0;
+  padding: 6px 12px;
+}

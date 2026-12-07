@@ -1,0 +1,68 @@
+.critical {
+  margin-top: 22px;
+  border: 1px solid #efd0d9;
+  background: #fff9fa;
+  padding: 18px 22px;
+  border-radius: 15px;
+}
+
+.critical .section-title {
+  margin: 0 0 13px;
+}
+
+.critical .section-title h2 {
+  font-size: 21px;
+}
+
+.gate {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 15px 0;
+  color: #7b4757;
+}
+
+.gate>span {
+  flex: 1;
+}
+
+.critical-grid {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 10px;
+}
+
+.critical-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: white;
+  border: 1px solid #f0dce2;
+  border-radius: 10px;
+  padding: 11px;
+  color: #3c3037;
+  font-size: 13px;
+  min-width: 0;
+}
+
+.critical-item>b {
+  display: grid;
+  place-items: center;
+  min-width: 36px;
+  height: 36px;
+  border-radius: 9px;
+  background: #fce4e9;
+  color: var(--red);
+}
+
+.critical-item>span {
+  flex: 1;
+  min-width: 0;
+}
+
+.critical-item small {
+  display: block;
+  color: var(--muted);
+  font-size: 11px;
+  overflow-wrap: anywhere;
+}

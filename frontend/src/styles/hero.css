@@ -1,0 +1,93 @@
+.hero {
+  background: linear-gradient(110deg,#681329 0%,#a91f3d 68%,#be3852 100%);
+  border-radius: 22px;
+  color: #fff;
+  padding: 42px 48px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  overflow: hidden;
+  position: relative;
+  min-height: 294px;
+}
+
+.hero>div:first-child {
+  max-width: 600px;
+  position: relative;
+  z-index: 1;
+}
+
+.eyebrow {
+  color: var(--red);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.eyebrow.light {
+  color: #ffd0d7;
+}
+
+.hero h1 {
+  font-size: clamp(42px,5vw,72px);
+  line-height: 1.04;
+  letter-spacing: -3px;
+  margin: 13px 0 15px;
+}
+
+.hero em {
+  font-style: normal;
+  color: #ffbdc8;
+}
+
+.hero p {
+  font-size: 16px;
+  color: #fae2e8;
+  max-width: 460px;
+  margin-bottom: 23px;
+}
+
+.hero-art {
+  width: 34%;
+  height: 220px;
+  display: grid;
+  place-items: center;
+  position: relative;
+}
+
+.hero-art>svg {
+  width: 160px;
+  height: 160px;
+  stroke-width: 1.15;
+  filter: drop-shadow(0 20px 22px #680f2b66);
+  color: #ffdce1;
+  fill: #e8506d33;
+}
+
+.orbit {
+  position: absolute;
+  width: 250px;
+  height: 250px;
+  border: 1px solid #ffffff26;
+  border-radius: 50%;
+}
+
+.orbit.two {
+  width: 320px;
+  height: 320px;
+}
+
+.hero-art>span {
+  position: absolute;
+  bottom: 0;
+  background: #fff;
+  color: var(--red);
+  padding: 9px 20px;
+  border-radius: 50px;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  font-weight: 750;
+  box-shadow: 0 8px 24px #68132955;
+}
